@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+joblib>=1.3
+streamlit>=1.40
+jupyter
+pytest
+python-pptx
+pillow

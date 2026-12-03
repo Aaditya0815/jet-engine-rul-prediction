@@ -1,0 +1,5 @@
+dataset,train_engines,test_engines,train_rows,conditions_in_readme,regimes_found_by_kmeans,best_silhouette,sensors_used
+FD001,100,100,20631,1,1,0.3588411473420174,14
+FD002,260,259,53759,6,6,0.9971150107245763,19
+FD003,100,100,24720,1,1,0.3672822743585207,16
+FD004,249,248,61249,6,6,0.9970698732739017,19
